@@ -1,0 +1,6 @@
+{
+  "name": "NextPath",
+  "description": "NextPath helps students explore careers, build roadmaps, practice real-world skills, and track opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
